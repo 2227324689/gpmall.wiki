@@ -53,19 +53,19 @@
 3. 打开项目
 4. 配置淘宝镜像
 
-```sh
+```
 npm config set registry https://registry.npm.taobao.org
 ```
 
 1. 执行  
 
-```sh
+```
 npm install
 ```
 
 1. 执行
 
-```sh
+```
 npm run dev
 ```
 
